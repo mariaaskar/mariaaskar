@@ -23,7 +23,9 @@ I turn ideas and designs into interactive, responsive web experiences while acti
 ---
 
 ### 🚀 Featured Work
-* **[Solar System Interactive Menu](https://mariaaskar.github.io/planets-project/)** — *CSS Hover Effects, Transitions & Spatial Layout*
+* **[Interactive Drag & Drop Board](https://github.io)** — *Vanilla JavaScript, HTML5 Drag & Drop API & DOM Manipulation*
+* **[Solar System Interactive Menu](https://github.io)** — *CSS Hover Effects, Transitions & Spatial Layout*
+
 * *More interactive JavaScript, React & Next.js projects coming soon...*
 
 ---
