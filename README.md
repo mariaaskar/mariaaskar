@@ -1,16 +1,46 @@
-## Hi there 👋
+<!-- البنر العلوي المتدرج -->
+<div align="center">
+  <img src="https://vercel.app" width="100%" />
+</div>
 
-<!--
-**mariaaskar/mariaaskar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- عنوان متحرك -->
+<h3 align="center">
+  <img src="https://demolab.com" alt="Typing SVG" />
+</h3>
 
-Here are some ideas to get you started:
+<br/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!-- نبذة وصورة متحركة -->
+<img align="right" alt="Coding" width="320" src="https://giphy.com">
+
+### 👩‍💻 About Me
+- 🌱 Currently building interactive projects with **JavaScript, React & Tailwind CSS**
+- 💻 Passionate about crafting clean, responsive, and user-friendly web interfaces
+- 🚀 Always learning and exploring modern frontend technologies
+- 📫 Reach me on **LinkedIn** or check out my repositories below!
+
+<br clear="right"/>
+
+---
+
+### 🛠️ Tech Stack & Tools
+<p align="left">
+  <img src="https://skillicons.dev" />
+</p>
+
+---
+
+### 📊 GitHub Stats
+<div align="center">
+  <img height="165em" src="https://vercel.app"/>
+  <img height="165em" src="https://vercel.app"/>
+</div>
+
+---
+
+### 🌐 Connect with Me
+<p align="left">
+  <a href="https://linkedin.com" target="_blank">
+    <img src="https://shields.io" alt="LinkedIn" />
+  </a>
+</p>
